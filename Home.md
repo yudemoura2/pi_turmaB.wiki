@@ -1,1 +1,11 @@
-Welcome to the pi_turmaB wiki!
+# Projeto SP
+O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
+# Equipe 
+
+| Nome |Responsabilidade |E-mail|Github|
+| ------------- | ------------- | ------------- | ------------- |
+|Gabriel Marques|Content Cell| xx | xx |
+|José Victor    |Desenvolvimento da tela Home        |caang.2022119isinf23@aluno.ifpi.edu.br|joseif23|
+|Júlia Maria    |Prototipagem das telas no MarvelApp |caang.2022119isinf24@aluno.ifpi.edu.br|xx|
+|Yasmim Mari    |Prototipagem das telas no MarvelApp |caang.2022119isinf51@aluno.ifpi.edu.br|xx|
+|Yude Teixeira  |Desenvolvimento da tela Documento de Visão|caang.2022119isinf52@aluno.ifpi.edu.br|yudemoura2|
