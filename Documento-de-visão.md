@@ -11,7 +11,7 @@ A culminância do projeto é o desenvolvimento de um website com informações g
 
 
 ##  1.3 Visão Geral
-O website irá oferecer uma maneira informatizada e eficiente das informações coletadas sobre a cidade de São Pedro do Piauí. O usuário terá acesso a f imagens e vídeos sobre a cidade, bem como saber onde se hospedar oque comer se divertir.
+O website irá oferecer uma maneira informatizada e eficiente das informações coletadas sobre a cidade de São Pedro do Piauí. O usuário terá acesso a  imagens e vídeos sobre a cidade, bem como saber onde se hospedar oque comer se divertir.
 
 
 
