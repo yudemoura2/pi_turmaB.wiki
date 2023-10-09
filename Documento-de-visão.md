@@ -1,17 +1,17 @@
 # 1.Introdução
 
 ##  1.1 Propósito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de uma página web sobre a cidade de são Pedro do Piauí.
+
 
 ##  Escopo
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
+Este projeto tem como finalidade unir os conhecimentos da disciplina de programação web e geografia. 
 
-A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
+A culminância do projeto é o desenvolvimento de um website com informações geográficas sociais econômicas da cidade de São Pedro do piaui.
 
-O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
 
 ##  1.3 Visão Geral
-Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+O website irá oferecer uma maneira informatizada e eficiente das informações coletadas sobre a cidade de São Pedro do Piauí. O usuário terá acesso a f imagens e vídeos sobre a cidade, bem como saber onde se hospedar oque comer se divertir.
 
 
 
