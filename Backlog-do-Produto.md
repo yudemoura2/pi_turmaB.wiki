@@ -1,5 +1,5 @@
 
-# Telas dos proti
+# Telas dos Prototipos
 | Tela  | Link |
 | ------------- | ------------- |
 | Home  | [link marvelapp](https://marvelapp.com/project/6828088/screen/92619551)  |
