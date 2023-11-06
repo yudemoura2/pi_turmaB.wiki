@@ -1,4 +1,5 @@
-# Projeto São Pedro do piauí
+# Projeto São Pedro do Piauí
+O Projeto é running example da disciplina de Análise e Projeto de Sistemas
 # Equipe 
 
 | Nome |Responsabilidade |E-mail|Github|
