@@ -1,4 +1,4 @@
-# Projeto SP
+# Projeto São Pedro do piauí
 # Equipe 
 
 | Nome |Responsabilidade |E-mail|Github|
