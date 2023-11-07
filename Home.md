@@ -1,5 +1,5 @@
 # Projeto São Pedro do Piauí
-O Projeto é running example da disciplina de Análise e Projeto de Sistemas
+O Projeto é running example da disciplina de Projeto integradorII
 # Equipe 
 
 | Nome |Responsabilidade |E-mail|Github|
