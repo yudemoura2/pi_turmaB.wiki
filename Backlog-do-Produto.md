@@ -3,7 +3,7 @@
 | Tela  | Link |
 | ------------- | ------------- |
 | Primeira versão  | [link marvelapp](https://marvelapp.com/project/6828088/screen/92619551)  |
-| Segunda versão | [link figma](https://www.figma.com/file/Rb7fnoTXqfVnXIirj3zeoO/Untitled?type=design&node-id=0%3A1&mode=design&t=NFFze3Q25qiOAx9N-1)  |
+| Segunda versão | [link figma]https://www.figma.com/proto/Rb7fnoTXqfVnXIirj3zeoO/Untitled?type=design&node-id=22-2&t=2ekbBJbci2jCCC3Q-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=149%3A18&mode=design  | 
 
 # Tarefas
 | Id | Tarefa | Status |
