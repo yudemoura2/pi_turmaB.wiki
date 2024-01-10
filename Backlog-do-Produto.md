@@ -8,8 +8,8 @@
 # Tarefas
 | Id | Tarefa | Status |
 | --- | --- | --- |
-|001| Prototipagem das telas no Figma | Em andamento|
-|002| Correção Documento de visão/Home |     |
-|003|  |  |
+|001| Prototipagem das telas no Figma | Concluída|
+|002| Correção Documento de visão/Home | Concluída |
+|003| Correção da página o que comer | Concluída |
 |004|||
-|005|||Desenvolvimento da tela Home
+|005|||
